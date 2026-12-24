@@ -1,4 +1,4 @@
-from flask import Flask, request
+from flask import request
 from hello_world import app
 from hello_world.formater import get_formatted, SUPPORTED, PLAIN
 
