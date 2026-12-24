@@ -48,9 +48,4 @@ def plain_text_upper_case(msg, imie):
 
 
 def plain_text_lower_case(msg, imie):
-<<<<<<< HEAD
     return plain_text(msg.lower(), imie.lower())
-
-=======
-    return plain_text(msg.lower(), imie.lower())
->>>>>>> parent of 6423f2c (dalsze poprawki formatera)

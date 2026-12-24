@@ -1,4 +1,4 @@
-from flask import Flask, request
+from flask import request
 from hello_world import app
 from hello_world.formater import get_formatted, SUPPORTED, PLAIN
 
@@ -19,9 +19,4 @@ def index():
 
 @app.route('/outputs')
 def supported_output():
-<<<<<<< HEAD
     return ", ".join(SUPPORTED)
-
-=======
-    return ", ".join(SUPPORTED)
->>>>>>> parent of 6423f2c (dalsze poprawki formatera)
