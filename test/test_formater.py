@@ -58,3 +58,4 @@ class TestFormater(unittest.TestCase):
             {"imie": "Olaf", "msg": "Hi"},
         )
         self.assertIn("<name>Olaf</name>", get_formatted("Hi", "Olaf", XML))
+
