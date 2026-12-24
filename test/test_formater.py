@@ -57,5 +57,9 @@ class TestFormater(unittest.TestCase):
             json.loads(get_formatted("Hi", "Olaf", JSON)),
             {"imie": "Olaf", "msg": "Hi"},
         )
+<<<<<<< HEAD
         self.assertIn("<name>Olaf</name>", get_formatted("Hi", "Olaf", XML))
 
+=======
+        self.assertIn("<name>Olaf</name>", get_formatted("Hi", "Olaf", XML))
+>>>>>>> parent of 6423f2c (dalsze poprawki formatera)
