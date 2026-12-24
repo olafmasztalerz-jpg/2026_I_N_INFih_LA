@@ -1,6 +1,8 @@
+import json
 import unittest
 from hello_world import app
 from hello_world.formater import SUPPORTED
+from hello_world.views import moje_imie, msg
 
 
 class FlaskrTestCase(unittest.TestCase):
@@ -15,4 +17,6 @@ class FlaskrTestCase(unittest.TestCase):
 
     def test_msg_with_output(self):
         rv = self.app.get('/?output=json')
-        self.assertEqual(b'{ "imie":"Natalia", "mgs":Hello World!"}', rv.data)
+        parsed = json.loads(rv.data)
+        self.assertEqual(parsed['imie'], moje_imie)
+        self.assertEqual(parsed['msg'], msg)
